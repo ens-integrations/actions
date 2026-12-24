@@ -73,7 +73,7 @@
     "@turnkey/sdk-server": ">=4.9.1 <5.0.0",
     "@turnkey/react-wallet-kit": ">=1.1.1 <2.0.0",
     "@turnkey/viem": ">=0.14.1 <0.15.0",
-    "viem": ">=2.33.0 <2.34.0"
+    "viem": ">=2.35.1 <2.36.0"
   },
   "peerDependenciesMeta": {
     "@dynamic-labs/ethereum": {
@@ -119,7 +119,8 @@
     "prettier": "~3.7.4",
     "tsx": "^4.7.1",
     "typescript": "^5.2.2",
-    "viem": "2.33.0",
-    "vitest": "^3.2.7"
+    "viem": "2.35.1",
+    "vitest": "^3.2.7",
+    "zod": "^4.0.5"
   }
 }
